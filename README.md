@@ -1,17 +1,22 @@
-# Hi, I'm Shivam Saini 👋
+<img src="./assets/banner.svg" width="100%" alt="Shivam Saini, DevOps and Cloud Engineer">
 
-**DevOps & Cloud Engineer at Altiusoft** · Gurugram, India
+I'm the sole DevOps engineer at **Altiusoft** in Gurugram, India, for an AI meeting-intelligence SaaS on Azure. I look after how it is built, released, secured and paid for.
 
-I'm the sole DevOps engineer for an AI meeting-intelligence SaaS on Azure. I look after how it is built, released, secured and paid for.
+## The pipeline I run
 
-## What I work on
+<img src="./assets/pipeline.svg" width="100%" alt="Release pipeline: test, build and smoke test, Trivy scan report, publish by digest with OIDC, install on preprod, promote the same digest and lock it, then install on production. If a check fails, the previous release goes back.">
 
-- **CI/CD:** GitHub Actions pipelines that run Python, PostgreSQL and TypeScript checks, smoke-test the release images, and deploy with health checks. Images are tagged by commit SHA, so a rollback is a redeploy of the previous SHA, not a rebuild.
-- **Recoverable infrastructure:** application state lives in managed PostgreSQL and Blob Storage, so the VM is disposable. In a destroy drill the containers recovered in 14 seconds; a full VM rebuild takes under 30 minutes.
-- **Pipeline security:** OIDC sign-in to Azure from the image pipeline, pinned SSH host keys for deploys, actions pinned by commit, and Trivy image scan reports.
-- **Cloud cost:** a daily Azure cost email, built on an Automation runbook with managed identity, that flags unusual spend.
+A person starts each stage. The workflows sign in to Azure with OIDC, so they need no stored cloud password.
 
-Before this I was a DevOps intern at Poetistic, working on AWS staging and production (EC2, RDS, VPC, ALB, IAM).
+## What I've built
+
+<img src="./assets/card-release.svg" width="100%" alt="Build once, promote the same image. The image that passed preprod is the one production gets. Nothing is rebuilt on the way, and the installer restores the previous release if a check fails.">
+
+<img src="./assets/card-vm.svg" width="100%" alt="A server that can be thrown away. App data lives in managed PostgreSQL and Blob Storage. In a destroy drill, containers were back in 14 seconds. Rebuilding the whole VM takes under 30 minutes.">
+
+<img src="./assets/card-cost.svg" width="100%" alt="Azure spend, read in 30 seconds. A daily email compares yesterday with the usual day and flags any resource whose cost jumps. It signs in with a managed identity, so there is no password to store.">
+
+My work code is private. In public, I have [my-shared-library](https://github.com/Shivu1802/my-shared-library), a Jenkins shared library for Maven builds and tests, static analysis, and Docker image build, Trivy scan and push.
 
 ## Tools
 
@@ -22,20 +27,10 @@ Before this I was a DevOps intern at Poetistic, working on AWS staging and produ
 | CI/CD and containers | GitHub Actions, Docker, Docker Compose, Jenkins, Trivy |
 | Systems | Linux, Nginx, Bash, Python, PowerShell, TLS, DNS |
 
-## Currently learning
+## Background
 
-Kubernetes, preparing for the **CKA** exam (target: February 2027).
+- **Now learning:** Kubernetes, preparing for the CKA exam (target: February 2027)
+- **Before Altiusoft:** DevOps intern at Poetistic, on AWS staging and production
+- **Certified:** Azure Fundamentals (AZ-900), Azure AI Fundamentals (AI-900)
 
-## Public work
-
-My work code is private. Here is a personal project:
-
-- [my-shared-library](https://github.com/Shivu1802/my-shared-library): Jenkins shared library with reusable steps for Maven builds and tests, static code analysis, and Docker image build, Trivy scan and push.
-
-## Certifications
-
-Microsoft Certified: Azure Fundamentals (AZ-900) · Azure AI Fundamentals (AI-900)
-
-## Contact
-
-[LinkedIn](https://linkedin.com/in/shivam-saini1802)
+Find me on [LinkedIn](https://linkedin.com/in/shivam-saini1802).

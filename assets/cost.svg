@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 196" role="img" aria-label="daily-cost.mail">
+<style>text{font-family:Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace;fill:#ffffff;white-space:pre}.m{fill:#a9b9d3}.y{fill:#ffcb2e}.r{fill:#ff8a75}.l{fill:none;stroke:#ffcb2e;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}.f{fill:none;stroke:#ff8a75;stroke-width:5;stroke-dasharray:3 11;stroke-linecap:round}.s{fill:#0c1628;stroke:#ffffff;stroke-width:5}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="838" height="194" rx="12" fill="#0c1628" stroke="#2c4166" stroke-width="2"/>
+<path d="M2 40V13A11 11 0 0 1 13 2H827A11 11 0 0 1 838 13V40Z" fill="#17263f"/><circle cx="26" cy="20" r="6" fill="#ff8a75"/><circle cx="46" cy="20" r="6" fill="#ffcb2e"/><circle cx="66" cy="20" r="6" fill="#a9b9d3"/>
+<text x="420" y="26" font-size="16" font-weight="400" class="m" text-anchor="middle">daily-cost.mail</text>
+<g transform="translate(0 34)"><rect x="30" y="96" width="18" height="36" rx="4" fill="#ffcb2e"/><rect x="59" y="90" width="18" height="42" rx="4" fill="#ffcb2e"/><rect x="88" y="98" width="18" height="34" rx="4" fill="#ffcb2e"/><rect x="117" y="92" width="18" height="40" rx="4" fill="#ffcb2e"/><rect x="146" y="95" width="18" height="37" rx="4" fill="#ffcb2e"/><rect x="175" y="34" width="18" height="98" rx="4" fill="#ff8a75"/><rect x="204" y="93" width="18" height="39" rx="4" fill="#ffcb2e"/></g>
+<text x="262" y="82" font-size="22" font-weight="700" class="" text-anchor="start">Azure spend, read in 30 seconds</text>
+<text x="262" y="114" font-size="17" font-weight="400" class="m" text-anchor="start">A daily email compares yesterday with the usual</text>
+<text x="262" y="140" font-size="17" font-weight="400" class="m" text-anchor="start">day and flags cost jumps. It signs in with a</text>
+<text x="262" y="166" font-size="17" font-weight="400" class="m" text-anchor="start">managed identity, so no password is stored.</text>
+</svg>

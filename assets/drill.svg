@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 196" role="img" aria-label="destroy-drill.log">
+<style>text{font-family:Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace;fill:#ffffff;white-space:pre}.m{fill:#a9b9d3}.y{fill:#ffcb2e}.r{fill:#ff8a75}.l{fill:none;stroke:#ffcb2e;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}.f{fill:none;stroke:#ff8a75;stroke-width:5;stroke-dasharray:3 11;stroke-linecap:round}.s{fill:#0c1628;stroke:#ffffff;stroke-width:5}
+.v{animation:gone 6s ease-in-out infinite}@keyframes gone{0%,55%,85%,100%{opacity:1}65%,75%{opacity:.12}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="838" height="194" rx="12" fill="#0c1628" stroke="#2c4166" stroke-width="2"/>
+<path d="M2 40V13A11 11 0 0 1 13 2H827A11 11 0 0 1 838 13V40Z" fill="#17263f"/><circle cx="26" cy="20" r="6" fill="#ff8a75"/><circle cx="46" cy="20" r="6" fill="#ffcb2e"/><circle cx="66" cy="20" r="6" fill="#a9b9d3"/>
+<text x="420" y="26" font-size="16" font-weight="400" class="m" text-anchor="middle">destroy-drill.log</text>
+<g transform="translate(0 34)"><path class="l" d="M100 82H140M140 82Q152 82 152 70V52H176M140 82Q152 82 152 94V112H176"/><rect class="v" x="30" y="50" width="70" height="64" rx="8" fill="#0c1628" stroke="#ff8a75" stroke-width="5" stroke-dasharray="9 8"/><path d="M176 36v28c0 11 46 11 46 0v-28" fill="#0c1628" stroke="#ffffff" stroke-width="5"/><ellipse cx="199" cy="36" rx="23" ry="8" fill="#0c1628" stroke="#ffffff" stroke-width="5"/><path d="M176 102v28c0 11 46 11 46 0v-28" fill="#0c1628" stroke="#ffffff" stroke-width="5"/><ellipse cx="199" cy="102" rx="23" ry="8" fill="#0c1628" stroke="#ffffff" stroke-width="5"/></g>
+<text x="262" y="82" font-size="22" font-weight="700" class="" text-anchor="start">A server that can be thrown away</text>
+<text x="262" y="114" font-size="17" font-weight="400" class="m" text-anchor="start">App data lives in PostgreSQL and Blob Storage.</text>
+<text x="262" y="140" font-size="17" font-weight="400" class="m" text-anchor="start">Containers were back in 14 seconds in a drill.</text>
+<text x="262" y="166" font-size="17" font-weight="400" class="m" text-anchor="start">A full VM rebuild takes under 30 minutes.</text>
+</svg>

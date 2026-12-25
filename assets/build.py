@@ -26,7 +26,7 @@ def train(path, secs):
 # banner
 p = "M44 188H620Q650 188 664 168L700 116Q714 96 744 96H796"
 css, tr = train(p, 7)
-svg("banner.svg", 236, "Shivam, DevOps and Cloud Engineer", "\n".join([
+svg("header.svg", 236, "Shivam, DevOps and Cloud Engineer", "\n".join([
     t(40, 86, "Shivam", 60, 700), t(42, 130, "DevOps &amp; Cloud Engineer", 27, 400, "m"),
     f'<path class="l" d="{p}"/>', stop(44, 188), stop(332, 188), stop(620, 188), stop(796, 96), tr,
     t(32, 222, "Commit", 18), t(332, 222, "Test", 18, a="middle"), t(620, 222, "Release", 18, a="middle"),

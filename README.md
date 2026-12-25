@@ -1,4 +1,4 @@
-<img src="./assets/banner.svg" width="100%" alt="Shivam, DevOps and Cloud Engineer">
+<img src="./assets/header.svg" width="100%" alt="Shivam, DevOps and Cloud Engineer">
 
 I'm the sole DevOps engineer at **Altiusoft** in Gurugram, India, for an AI meeting-intelligence SaaS on Azure. I look after how it is built, released, secured and paid for.
 
